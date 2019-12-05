@@ -134,6 +134,7 @@ Technical metrics are available in v3.0 of the Odata API. However, in their curr
 Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount. For example, the ‘when will it be done’ chart uses 10 weeks’ worth of historical data, if you have six weeks’ worth of data you may want to edit to just use those six weeks rather than including an extra four weeks of zero throughput. You may also want to project further out than the default 30 days for the ‘what will we get’ visual. 
 
 _To edit ‘When will it be done?’_
+
 Click on the ellipsis (three dots), then edit
 
 ![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWIBD%201.png)
@@ -146,6 +147,7 @@ you’d like to use (so if you wanted to use 7 weeks’ worth of data change it 
 Go back to report and view your updated visual.
 
 _To edit ‘What will we get?’_
+
 Click on the ellipsis (three dots), then edit
 
 ![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWWG%201.png)
