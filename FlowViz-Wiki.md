@@ -2,6 +2,9 @@ Here you'll find explanations of the key charts within FlowViz and how to use th
 
 ## Chart Guidance
 ### Quality – How Well
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Quality%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Quality%202.png)
+
+
 _What is this chart?_
 
 Quality is measured as the percentage of completed work that is marked as bug work item type. The number of bugs completed each week is divided by the total count of completed items that same week.
@@ -19,6 +22,7 @@ _When overdriven, what can it lead to?_
 Responsiveness metric may increase for bug work item types. The number of open defects may grow (and thus work item age for these items will increase) if PBI/User Story work is done in preference.
 
 ### Productivity – How Much
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Productivity%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Productivity%202.png)
 _What is this chart?_ 
 
 Productivity is measured as the number of completed PBIs/User Stories and Bugs per week, commonly referred to as Throughput. The chart counts how many items were finished each calendar week, helping see the trend over time.
@@ -36,6 +40,7 @@ _When overdriven, what can it lead to?_
 Quality metric goes up (wrong direction!) as more bugs are reported. Predictability may move down into more orange bars (starting more than finishing).
 
 ### Responsiveness – How Fast
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Responsiveness%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Responsiveness%202.png)
 _What is this chart?_ 
 
 Responsiveness is measured as the average cycle time for all items completed in the same week. Cycle time is calculated from a work item first entering an In Progress state to entering a Completed state.
@@ -53,6 +58,7 @@ _When overdriven, what can it lead to?_
 Quality metric goes up as more defects are reported due to premature completion. Predictability chart has higher peaks as more work completes but then work starts on more bugs that are opened.
 
 ### Predictability – How Repeatable
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Predictability%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Predictability%202.png)
 _What is this chart?_
 
 Predictability is measured as net flow per week. The dashboard counts how many items were finished and subtracts how many items were started for the same calendar week creating a positive bar (blue) if more is finished than started, or a negative bar (orange) if more items were started than finished.
@@ -70,6 +76,8 @@ _When overdriven, what can it lead to?_
 Quality metric goes up as more defects are reported due to premature completion.
 
 ### When will it be done?
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/When%20Will%20It%20Be%20Done%201.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/When%20Will%20It%20Be%20Done%202.png)
 _What is this chart?_ 
 
 Based on the number of items to forecast (drop down), what is the percentage likelihood of completion in number of days. The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 10 weeks. The output is distribution of these simulations, with 50th /85th /95th percentiles of likelihood. The current backlog size number is based on the number of items (PBI/User Stories & Bugs) in the backlog that are not in a Removed or Completed state.
@@ -83,6 +91,7 @@ _How is it misused?_
 Only using it at the beginning of the project/product development. It should be continually inspected as part of your product/project progress. Another common mistake is not throwing away ‘old data’, which is something you should do if context/domain/team size changes. Use this chart to see if ‘everything’ is needed and re-prioritise scope.
 
 ### What will we get? 
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/What%20Will%20We%20Get.png)
 _What is this chart?_ 
 
 Based on historical throughput of the last 10 days, how many items are we likely to deliver in the next 30 days. The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 10 weeks. The output is distribution of these simulations, with 50th / 85th /95th percentiles of likelihood for number of items in the next 30 days.
