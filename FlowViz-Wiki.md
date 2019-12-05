@@ -1,5 +1,3 @@
-# FlowViz Wiki
-
 Here you'll find explanations of the key charts within FlowViz and how to use them, as well as answers to questions I typically get asked. Please reach out if you think something is missing or would like to contribute.
 
 ## Chart Guidance
