@@ -112,17 +112,16 @@ should focus on slicing items.
 ## FAQs
 
 ### How is lead time/cycle time calculated?
-Lead time measures the total time elapsed from the creation of work items to their completion.
-Cycle time measures the time it takes for your team to complete work items once they begin actively
-working on them.
-The following diagram illustrates how lead time differs from cycle time.
+Lead time measures the total time elapsed from the creation of work items to their completion. Cycle time measures the time it takes for your team to complete work items once they begin actively working on them. 
+The following diagram illustrates how lead time differs from cycle time in the context of Azure DevOps.
 
+![](https://docs.microsoft.com/en-us/azure/devops/report/dashboards/_img/cycle-lead-time-concept-intro.png?view=azure-devops)
 
-Lead time is calculated from work item creation to entering a completed state.
-Cycle time is calculated from a work item first entering an In Progress state to entering a Completed
-state.
+Lead time is calculated from work item creation to entering a completed state. Cycle time is calculated from a work item first entering an In Progress state to entering a Completed state.
 
 ### Why does my scatter chart have white spaces?
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/White%20Spaces.png)
+
 Unfortunately, Power BI does not like date on the x-axis with a scatter plot - using the CompletedDate column will present an error message. The workaround for this, which the scatter plot currently uses, is to use the _CompletedDateSK_ field. This is treated as a whole number, so for an item completed on 4th December 2019, it would be 20191204 or 20,191,204. Due to this being treated as a ‘number’ it creates these white spaces which you will likely see in your charts.
 
 ### Why don’t you have velocity in this dashboard?
