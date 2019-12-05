@@ -136,16 +136,24 @@ Changing the forecasting visuals is relatively simple to do. Reasons for this co
 To edit ‘When will it be done?’ 
 Click on the ellipsis (three dots), then edit
 
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWIBD%201.png)
+
 Scroll down to line 173 in the code, edit the number 70 (10 weeks x 7 days = 70) to the number of days
 you’d like to use (so if you wanted to use 7 weeks’ worth of data change it to 49). Then hit save.
+
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWIBD%202.png)
 
 Go back to report and view your updated visual.
 
 To edit ‘What will we get?’
 Click on the ellipsis (three dots), then edit
 
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWWG%201.png)
+
 Scroll down to line 151 in the code, edit the number 30 (30 days projection) to the number of days
 you’d like to forecast into the future to (so if you wanted to forecast number of items for the next 6
 weeks’ change it to 42). Then hit save.
+
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWWG%202.png)
 
 Go back to report and view your updated visual.
