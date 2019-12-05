@@ -1,0 +1,139 @@
+Here you'll find explanations of the key charts within FlowViz and how to use them, as well as answers to questions I typically get asked. Please reach out if you think something is missing or would like to contribute.
+
+## Chart Guidance
+### Quality – How Well
+_What is this chart?_
+
+Quality is measured as the percentage of completed work that is marked as bug work item type. The number of bugs completed each week is divided by the total count of completed items that same week.
+
+_What is the intended behaviour?_
+
+Help teams continuously triage and complete bug work items at a consistent rate. Try and drive to keep the percentage level (and low!) without deferring bugs.
+
+_How is it gamed?_ 
+
+Bugs are entered as PBIs/User Stories (seen by growing throughput, but lowering customer satisfaction and complaints)
+
+_When overdriven, what can it lead to?_ 
+
+Responsiveness metric may increase for bug work item types. The number of open defects may grow (and thus work item age for these items will increase) if PBI/User Story work is done in preference.
+
+### Productivity – How Much
+_What is this chart?_ 
+
+Productivity is measured as the number of completed PBIs/User Stories and Bugs per week, commonly referred to as Throughput. The chart counts how many items were finished each calendar week, helping see the trend over time.
+
+_What is the intended behaviour?_ 
+
+Help teams find what level of throughput per week is consistently achievable and to find ways to increase this over time by improving their processes.
+
+_How is it gamed?_ 
+
+Throughput can be increased by breaking down items into smaller pieces (may not be a bad thing – so long as they are vertically slicing!). Teams could also prematurely sign-off work only to have bugs reported later (seen by increase in defect percentage in quality chart).
+
+_When overdriven, what can it lead to?_ 
+
+Quality metric goes up (wrong direction!) as more bugs are reported. Predictability may move down into more orange bars (starting more than finishing).
+
+### Responsiveness – How Fast
+_What is this chart?_ 
+
+Responsiveness is measured as the average cycle time for all items completed in the same week. Cycle time is calculated from a work item first entering an In Progress state to entering a Completed state.
+
+_What is the intended behaviour?_ 
+
+Help teams understand the cycle time for completing items, and to look for ways to reduce the time (and variability) by eliminating unnecessary steps and waste.
+
+_How is it gamed?_ 
+
+Only fast simple work is started (seen by initial increasing productivity only to regress later). Premature sign off of items as finished (seen by growing bug counts)
+
+_When overdriven, what can it lead to?_
+
+Quality metric goes up as more defects are reported due to premature completion. Predictability chart has higher peaks as more work completes but then work starts on more bugs that are opened.
+
+### Predictability – How Repeatable
+_What is this chart?_
+
+Predictability is measured as net flow per week. The dashboard counts how many items were finished and subtracts how many items were started for the same calendar week creating a positive bar (blue) if more is finished than started, or a negative bar (orange) if more items were started than finished.
+
+_What is the intended behaviour?_
+
+Stop starting, start finishing. Help teams focus on finishing something in-progress (or helping someone on the team finish something) before starting something new. Aim for getting close to zero consistently (meaning we finish as many things as we start).
+
+_How is it gamed?_ 
+
+Teams can prematurely sign-off work only to have bugs reported later (seen by increase in quality chart). Teams can slow down starting new work (seen by a decrease in productivity chart).
+
+_When overdriven, what can it lead to?_ 
+
+Quality metric goes up as more defects are reported due to premature completion.
+
+### When will it be done?
+_What is this chart?_ 
+
+Based on the number of items to forecast (drop down), what is the percentage likelihood of completion in number of days. The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 10 weeks. The output is distribution of these simulations, with 50th /85th /95th percentiles of likelihood. The current backlog size number is based on the number of items (PBI/User Stories & Bugs) in the backlog that are not in a Removed or Completed state.
+
+_What is the intended behaviour?_ 
+
+Software development is complex. Traditional estimation from teams normally produces a single result and does not produce a likelihood of meeting that result. More often than not the result presented is only 50% likely due to dividing the remaining work by the average. This means the odds of that result are a coin-toss. This method allows the reader/customer/client to choose the amount of risk they wish to sign-up to, in particular if they want to deliver ‘everything’.
+
+_How is it misused?_ 
+
+Only using it at the beginning of the project/product development. It should be continually inspected as part of your product/project progress. Another common mistake is not throwing away ‘old data’, which is something you should do if context/domain/team size changes. Use this chart to see if ‘everything’ is needed and re-prioritise scope.
+
+### What will we get? 
+_What is this chart?_ 
+
+Based on historical throughput of the last 10 days, how many items are we likely to deliver in the next 30 days. The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 10 weeks. The output is distribution of these simulations, with 50th / 85th /95th percentiles of likelihood for number of items in the next 30 days.
+
+_What is the intended behaviour?_ 
+
+Software development is complex. Traditional estimation from teams normally produces a single result and does not produce a likelihood of meeting that result. More often than not the result presented is only 50% likely due to dividing the remaining work by the average. This means the odds of that result are a coin-toss. This method allows the reader/customer/client to choose the amount of risk they wish to sign-up to, in particular if they have expectations that differ from both the team and what the data shows.
+
+_How is it misused?_ 
+
+Only using it at the beginning of the project/product development. It should be continually inspected as part of your product/project progress. Another common mistake is not throwing away ‘old data’, which is something you should do if context/domain/team size changes. Use this chart to see if re-prioritisation is needed, or if we
+should focus on slicing items.
+
+## FAQs
+
+### How is lead time/cycle time calculated?
+Lead time measures the total time elapsed from the creation of work items to their completion.
+Cycle time measures the time it takes for your team to complete work items once they begin actively
+working on them.
+The following diagram illustrates how lead time differs from cycle time.
+
+
+Lead time is calculated from work item creation to entering a completed state.
+Cycle time is calculated from a work item first entering an In Progress state to entering a Completed
+state.
+
+### Why does my scatter chart have white spaces?
+Unfortunately, Power BI does not like date on the x-axis with a scatter plot - using the CompletedDate column will present an error message. The workaround for this, which the scatter plot currently uses, is to use the _CompletedDateSK_ field. This is treated as a whole number, so for an item completed on 4th December 2019, it would be 20191204 or 20,191,204. Due to this being treated as a ‘number’ it creates these white spaces which you will likely see in your charts.
+
+### Why don’t you have velocity in this dashboard?
+Velocity (sum of effort/story points) is a metric that is easily abused/gamed and, through my years as a practitioner, I’ve found it to be pretty useless as a metric. It forces teams to focus too much on ‘getting our points up’ or just artificially inflating estimates and thus ‘increase velocity’. Countless studies (including my own) have proven that there is little/no correlation in points estimation, and that it is no better than using count of items (otherwise known as Throughput). Plus, Senior Managers and Executives don’t want to hear about story points, they want a language that makes sense, not some obscure voodoo :) This dashboard is all centred on flow and transparency, in a language that is simpler to digest, hence why velocity is excluded.
+
+### Can I add technical metrics?
+Technical metrics are available in v3.0 of the Odata API. However, in their current format I’ve found them to be limited in the value they can bring. You can bring them in as additional tables if you wish, however if you’re looking for things such as the DORA software delivery performance metrics (Lead time for changes, Deployment frequency, Time to restore service, Change failure rate) these are unfortunately not _currently_ available.
+
+### How I do I change the forecasting inputs/outputs?
+Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount. For example, the ‘when will it be done’ chart uses 10 weeks’ worth of historical data, if you have six weeks’ worth of data you may want to edit to just use those six weeks rather than including an extra four weeks of zero throughput. You may also want to project further out than the default 30 days for the ‘what will we get’ visual. 
+
+To edit ‘When will it be done?’ 
+Click on the ellipsis (three dots), then edit
+
+Scroll down to line 173 in the code, edit the number 70 (10 weeks x 7 days = 70) to the number of days
+you’d like to use (so if you wanted to use 7 weeks’ worth of data change it to 49). Then hit save.
+
+Go back to report and view your updated visual.
+
+To edit ‘What will we get?’
+Click on the ellipsis (three dots), then edit
+
+Scroll down to line 151 in the code, edit the number 30 (30 days projection) to the number of days
+you’d like to forecast into the future to (so if you wanted to forecast number of items for the next 6
+weeks’ change it to 42). Then hit save.
+
+Go back to report and view your updated visual.
