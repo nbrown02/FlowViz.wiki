@@ -130,15 +130,14 @@ Velocity (sum of effort/story points) is a metric that is easily abused/gamed an
 ### Can I add sprint/iteration data?
 Sprint/iteration data is not included by default (Agile ≠ Scrum) within the dashboard, however the Iterations table can be added, like so: 
 
-
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Iterations%20Data.png)
 
 Once added you can then add a sprint/iteration filter to your charts.
-
 
 ### Can I add technical data?
 Technical data (builds, releases, pipelines, etc.) is available in v3.0 of the Odata API. However, in their current format I’ve found it to be limited in the value it can bring. You can bring them in as additional tables if you wish (follow steps 1-6 for how to do this)
 
-
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Technical%20Data.png)
 
 However if you’re looking for things such as the DORA software delivery performance metrics (Lead time for changes, Deployment frequency, Time to restore service, Change failure rate) these are unfortunately not _currently_ available.
 
