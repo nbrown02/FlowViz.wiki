@@ -127,8 +127,20 @@ Unfortunately, Power BI does not like date on the x-axis with a scatter plot - u
 ### Why don’t you have velocity in this dashboard?
 Velocity (sum of effort/story points) is a metric that is easily abused/gamed and, through my years as a practitioner, I’ve found it to be pretty useless as a metric. It forces teams to focus too much on ‘getting our points up’ or just artificially inflating estimates and thus ‘increase velocity’. Countless studies (including my own) have proven that there is little/no correlation in points estimation, and that it is no better than using count of items (otherwise known as Throughput). Plus, Senior Managers and Executives don’t want to hear about story points, they want a language that makes sense, not some obscure voodoo :) This dashboard is all centred on flow and transparency, in a language that is simpler to digest, hence why velocity is excluded.
 
-### Can I add technical metrics?
-Technical metrics are available in v3.0 of the Odata API. However, in their current format I’ve found them to be limited in the value they can bring. You can bring them in as additional tables if you wish, however if you’re looking for things such as the DORA software delivery performance metrics (Lead time for changes, Deployment frequency, Time to restore service, Change failure rate) these are unfortunately not _currently_ available.
+### Can I add sprint/iteration data?
+Sprint/iteration data is not included by default (Agile ≠ Scrum) within the dashboard, however the Iterations table can be added, like so: 
+
+
+
+Once added you can then add a sprint/iteration filter to your charts.
+
+
+### Can I add technical data?
+Technical data (builds, releases, pipelines, etc.) is available in v3.0 of the Odata API. However, in their current format I’ve found it to be limited in the value it can bring. You can bring them in as additional tables if you wish (follow steps 1-6 for how to do this)
+
+
+
+However if you’re looking for things such as the DORA software delivery performance metrics (Lead time for changes, Deployment frequency, Time to restore service, Change failure rate) these are unfortunately not _currently_ available.
 
 ### How I do I change the forecasting inputs/outputs?
 Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount. For example, the ‘when will it be done’ chart uses 10 weeks’ worth of historical data, if you have six weeks’ worth of data you may want to edit to just use those six weeks rather than including an extra four weeks of zero throughput. You may also want to project further out than the default 30 days for the ‘what will we get’ visual. 
