@@ -83,7 +83,11 @@ Quality metric goes up as more defects are reported due to premature completion.
 
 _What is this chart?_ 
 
-Based on the number of items to forecast (drop down), what is the percentage likelihood of completion in number of days. The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 10 weeks. The output is distribution of these simulations, with 50th /85th /95th percentiles of likelihood. The current backlog size number is based on the number of items (PBI/User Stories & Bugs) in the backlog that are not in a Removed or Completed state.
+Based on the number of items to forecast (drop down), what is the percentage likelihood of completion in number of weeks. 
+
+The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 12 weeks (controlled via the input data range filter). The output is a distribution of these simulations in number of weeks to complete, with 50th / 85th / 95th percentiles of likelihood. As well as this, the throughput stability percentage is shown (aim to keep this below 25%).
+
+The current backlog size number is based on the number of items (PBI/User Stories & Bugs) in the backlog that are not in a Removed or Completed state.
 
 _What is the intended behaviour?_ 
 
@@ -98,7 +102,9 @@ Only using it at the beginning of the project/product development. It should be 
 
 _What is this chart?_ 
 
-Based on historical throughput of the last 10 days, how many items are we likely to deliver in the next 30 days. The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 10 weeks. The output is distribution of these simulations, with 50th / 85th /95th percentiles of likelihood for number of items in the next 30 days.
+Based on the number of weeks to forecast (drop down), what is the percentage likelihood of completion in number of items. 
+
+The chart runs 10,000 simulations of different scenarios using the historical throughput data of the last 12 weeks (controlled via the input data range filter). The output is a distribution of these simulations in number of items forecast to be delivered, with 50th / 85th / 95th percentiles of likelihood. As well as this, the throughput stability percentage is shown (aim to keep this below 25%).
 
 _What is the intended behaviour?_ 
 
