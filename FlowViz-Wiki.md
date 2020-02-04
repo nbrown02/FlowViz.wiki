@@ -78,8 +78,7 @@ _When overdriven, what can it lead to?_
 Quality metric goes up as more defects are reported due to premature completion.
 
 ### When will it be done?
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/When%20Will%20It%20Be%20Done%201.png)
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/When%20Will%20It%20Be%20Done%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWIBD%201.png)
 
 _What is this chart?_ 
 
@@ -93,12 +92,14 @@ _What is the intended behaviour?_
 
 Software development is complex. Traditional estimation from teams normally produces a single result and does not produce a likelihood of meeting that result. More often than not the result presented is only 50% likely due to dividing the remaining work by the average. This means the odds of that result are a coin-toss. This method allows the reader/customer/client to choose the amount of risk they wish to sign-up to, in particular if they want to deliver ‘everything’.
 
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWIBD%202.png)
+
 _How is it misused?_ 
 
 Only using it at the beginning of the project/product development. It should be continually inspected as part of your product/project progress. Another common mistake is not throwing away ‘old data’, which is something you should do if context/domain/team size changes. Use this chart to see if ‘everything’ is needed and re-prioritise scope.
 
 ### What will we get? 
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/What%20Will%20We%20Get.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWWG%201.png)
 
 _What is this chart?_ 
 
@@ -109,6 +110,8 @@ The chart runs 10,000 simulations of different scenarios using the historical th
 _What is the intended behaviour?_ 
 
 Software development is complex. Traditional estimation from teams normally produces a single result and does not produce a likelihood of meeting that result. More often than not the result presented is only 50% likely due to dividing the remaining work by the average. This means the odds of that result are a coin-toss. This method allows the reader/customer/client to choose the amount of risk they wish to sign-up to, in particular if they have expectations that differ from both the team and what the data shows.
+
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWWG%202.png)
 
 _How is it misused?_ 
 
@@ -148,31 +151,4 @@ Technical data (builds, releases, pipelines, etc.) is available in v3.0 of the O
 However if you’re looking for things such as the DORA software delivery performance metrics (Lead time for changes, Deployment frequency, Time to restore service, Change failure rate) these are unfortunately not _currently_ available.
 
 ### How I do I change the forecasting inputs/outputs?
-Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount. For example, the ‘when will it be done’ chart uses 10 weeks’ worth of historical data, if you have six weeks’ worth of data you may want to edit to just use those six weeks rather than including an extra four weeks of zero throughput. You may also want to project further out than the default 30 days for the ‘what will we get’ visual. 
-
-_To edit ‘When will it be done?’_
-
-Click on the ellipsis (three dots), then edit
-
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWIBD%201.png)
-
-Scroll down to line 173 in the code, edit the number 70 (10 weeks x 7 days = 70) to the number of days
-you’d like to use (so if you wanted to use 7 weeks’ worth of data change it to 49). Then hit save.
-
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWIBD%202.png)
-
-Go back to report and view your updated visual.
-
-_To edit ‘What will we get?’_
-
-Click on the ellipsis (three dots), then edit
-
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWWG%201.png)
-
-Scroll down to line 151 in the code, edit the number 30 (30 days projection) to the number of days
-you’d like to forecast into the future to (so if you wanted to forecast number of items for the next 6
-weeks’ change it to 42). Then hit save.
-
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Edit%20WWWG%202.png)
-
-Go back to report and view your updated visual.
+Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount, or if you need to "throw away" old data. Just change the 'Input data range' number for the number of weeks worth of data you do want to use. Watch the % stability though! 
