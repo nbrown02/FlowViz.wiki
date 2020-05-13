@@ -153,9 +153,13 @@ However if you’re looking for things such as the DORA software delivery perfor
 ### How can I add/remove/modify the percentiles?
 To do this there is a slight hack/workaround needed!
 1) Change the _Cycle Time (Calendar Days)_ under Y-Axis to be _Sum_ or _Count_
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%201.png)
 2) Go to the Analytics pane
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%202.png)
 3) Expand the percentiles section and modify as necessary
-4) Go back to the chart layout/fields - change Sum or Count back to Don’t Summarize
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%203.png)
+4) Go back to the chart layout/fields - change Sum or Count back to Don’t Summarise
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%204.png)
 
 ### How I do I change the forecasting inputs/outputs?
 Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount, or if you need to "throw away" old data. Just change the 'Input data range' number for the number of weeks worth of data you do want to use. Watch the % stability though! 
