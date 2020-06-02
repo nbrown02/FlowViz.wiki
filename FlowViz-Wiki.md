@@ -152,10 +152,10 @@ However if you’re looking for things such as the DORA software delivery perfor
 
 ### But don’t we need lots of data for forecasting?
 This isn’t actually true, and a common myth:
-With 5 samples we are confident that the median will fall inside the range of those 5 samples, so that already gives us an idea about our timing and we can make some simple projections
+* With 5 samples we are confident that the median will fall inside the range of those 5 samples, so that already gives us an idea about our timing and we can make some simple projections
 									_Actionable Agile Metrics For Predictability_
 
-With 11 samples we are confident that we know the whole range, as there is a 90% probability that every other sample will fall in that range (see the German Tank Problem). Knowing the range of possible values drastically reduces uncertainty
+* With 11 samples we are confident that we know the whole range, as there is a 90% probability that every other sample will fall in that range (see the German Tank Problem). Knowing the range of possible values drastically reduces uncertainty
 												_German Tank Problem_
 
 
