@@ -2,7 +2,7 @@ Here you'll find explanations of the key charts within FlowViz and how to use th
 
 ## Chart Guidance
 ### Quality – How Well
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Quality%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Quality%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Quality%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Quality%202.png)
 
 _What is this chart?_
 
@@ -21,7 +21,7 @@ _When overdriven, what can it lead to?_
 Responsiveness metric may increase for bug work item types. The number of open defects may grow (and thus work item age for these items will increase) if PBI/User Story work is done in preference.
 
 ### Productivity – How Much
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Productivity%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Productivity%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Productivity%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Productivity%202.png)
 
 _What is this chart?_ 
 
@@ -40,7 +40,7 @@ _When overdriven, what can it lead to?_
 Quality metric goes up (wrong direction!) as more bugs are reported. Predictability may move down into more orange bars (starting more than finishing).
 
 ### Responsiveness – How Fast
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Responsiveness%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Responsiveness%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Responsiveness%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Responsiveness%202.png)
 
 _What is this chart?_ 
 
@@ -59,7 +59,7 @@ _When overdriven, what can it lead to?_
 Quality metric goes up as more defects are reported due to premature completion. Predictability chart has higher peaks as more work completes but then work starts on more bugs that are opened.
 
 ### Predictability – How Repeatable
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Predictability%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Predictability%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Predictability%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Predictability%202.png)
 
 _What is this chart?_
 
@@ -78,7 +78,7 @@ _When overdriven, what can it lead to?_
 Quality metric goes up as more defects are reported due to premature completion.
 
 ### When will it be done?
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWIBD%201.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%201.png)
 
 _What is this chart?_ 
 
@@ -92,14 +92,14 @@ _What is the intended behaviour?_
 
 Software development is complex. Traditional estimation from teams normally produces a single result and does not produce a likelihood of meeting that result. More often than not the result presented is only 50% likely due to dividing the remaining work by the average. This means the odds of that result are a coin-toss. This method allows the reader/customer/client to choose the amount of risk they wish to sign-up to, in particular if they want to deliver ‘everything’.
 
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWIBD%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%202.png)
 
 _How is it misused?_ 
 
 Only using it at the beginning of the project/product development. It should be continually inspected as part of your product/project progress. Another common mistake is not throwing away ‘old data’, which is something you should do if context/domain/team size changes. Use this chart to see if ‘everything’ is needed and re-prioritise scope.
 
 ### What will we get? 
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWWG%201.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWWG%201.png)
 
 _What is this chart?_ 
 
@@ -111,7 +111,7 @@ _What is the intended behaviour?_
 
 Software development is complex. Traditional estimation from teams normally produces a single result and does not produce a likelihood of meeting that result. More often than not the result presented is only 50% likely due to dividing the remaining work by the average. This means the odds of that result are a coin-toss. This method allows the reader/customer/client to choose the amount of risk they wish to sign-up to, in particular if they have expectations that differ from both the team and what the data shows.
 
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/WWWG%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWWG%202.png)
 
 _How is it misused?_ 
 
@@ -129,7 +129,7 @@ The following diagram illustrates how lead time differs from cycle time in the c
 Lead time is calculated from work item creation to entering a completed state. Cycle time is calculated from a work item first entering an In Progress state to entering a Completed state.
 
 ### Why does my scatter chart have white spaces?
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/White%20Spaces.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/White%20Spaces.png)
 
 Unfortunately, Power BI does not like date on the x-axis with a scatter plot - using the CompletedDate column will present an error message. The workaround for this, which the scatter plot currently uses, is to use the _CompletedDateSK_ field. This is treated as a whole number, so for an item completed on 4th December 2019, it would be 20191204 or 20,191,204. Due to this being treated as a ‘number’ it creates these white spaces which you will likely see in your charts.
 
@@ -139,14 +139,14 @@ Velocity (sum of effort/story points) is a metric that is easily abused/gamed an
 ### Can I add sprint/iteration data?
 Sprint/iteration data is not included by default (Agile ≠ Scrum) within the dashboard, however the Iterations table can be added, like so: 
 
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Iterations%20Data.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Iterations%20Data.png)
 
 Once added you can then add a sprint/iteration filter to your charts.
 
 ### Can I add technical data?
 Technical data (builds, releases, pipelines, etc.) is available in v3.0 of the Odata API. However, in their current format I’ve found it to be limited in the value it can bring. You can bring them in as additional tables if you wish (follow steps 1-6 for how to do this)
 
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Technical%20Data.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Technical%20Data.png)
 
 However if you’re looking for things such as the DORA software delivery performance metrics (Lead time for changes, Deployment frequency, Time to restore service, Change failure rate) these are unfortunately not _currently_ available.
 
@@ -162,16 +162,16 @@ This isn’t actually true, and a common myth:
 ### How can I add/remove/modify the percentiles?
 To do this there is a slight hack/workaround needed!
 1) Change the _Cycle Time (Calendar Days)_ under Y-Axis to be _Sum_ or _Count_
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%201.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Percentiles%201.png)
 
 2) Go to the Analytics pane
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%202.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Percentiles%202.png)
 
 3) Expand the percentiles section and modify as necessary
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%203.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Percentiles%203.png)
 
 4) Go back to the chart layout/fields - change Sum or Count back to Don’t Summarise
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/master/Screenshots/Percentiles%204.png)
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Percentiles%204.png)
 
 ### How I do I change the forecasting inputs/outputs?
 Changing the forecasting visuals is relatively simple to do. Reasons for this could be if you don’t have ‘enough’ data yet but have a reasonable amount, or if you need to "throw away" old data. Just change the 'Input data range' number for the number of weeks worth of data you do want to use. Watch the % stability though! 
