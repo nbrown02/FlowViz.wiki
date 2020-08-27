@@ -128,11 +128,6 @@ The following diagram illustrates how lead time differs from cycle time in the c
 
 Lead time is calculated from work item creation to entering a completed state. Cycle time is calculated from a work item first entering an In Progress state to entering a Completed state.
 
-### Why does my scatter chart have white spaces?
-![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/White%20Spaces.png)
-
-Unfortunately, Power BI does not like date on the x-axis with a scatter plot - using the CompletedDate column will present an error message. The workaround for this, which the scatter plot currently uses, is to use the _CompletedDateSK_ field. This is treated as a whole number, so for an item completed on 4th December 2019, it would be 20191204 or 20,191,204. Due to this being treated as a ‘number’ it creates these white spaces which you will likely see in your charts.
-
 ### Why don’t you have velocity in this dashboard?
 Velocity (sum of effort/story points) is a metric that is easily abused/gamed and, through my years as a practitioner, I’ve found it to be pretty useless as a metric. It forces teams to focus too much on ‘getting our points up’ or just artificially inflating estimates and thus ‘increase velocity’. Countless studies (including my own) have proven that there is little/no correlation in points estimation, and that it is no better than using count of items (otherwise known as Throughput). Plus, Senior Managers and Executives don’t want to hear about story points, they want a language that makes sense, not some obscure voodoo :) This dashboard is all centred on flow and transparency, in a language that is simpler to digest, hence why velocity is excluded.
 
