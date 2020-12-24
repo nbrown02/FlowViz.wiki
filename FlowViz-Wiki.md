@@ -1,6 +1,6 @@
 Here you'll find explanations of the key charts within FlowViz and how to use them, as well as answers to questions I typically get asked. Please reach out if you think something is missing or would like to contribute.
 
-## Chart Guidance
+## Dashboard Page
 ### Quality – How Well
 ![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Quality%201.png)![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/Quality%202.png)
 
@@ -77,6 +77,8 @@ _When overdriven, what can it lead to?_
 
 Quality metric goes up as more defects are reported due to premature completion.
 
+## Forecast Page
+
 ### When will it be done?
 ![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%201.png)
 
@@ -117,6 +119,55 @@ _How is it misused?_
 
 Only using it at the beginning of the project/product development. It should be continually inspected as part of your product/project progress. Another common mistake is not throwing away ‘old data’, which is something you should do if context/domain/team size changes. Use this chart to see if re-prioritisation is needed, or if we
 should focus on slicing items.
+
+## WIP Page
+
+### Work Item Age
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%201.png)
+
+_What is this chart?_ 
+
+This chart shows the days in progress so far (aka age) for any items that are in-progress, ranked from the highest (oldest) work item age on the left, to the lowest (youngest) work item age on the right. Hovering on a bar reveals the work item title, with the average age for all the in-progress items displayed.
+
+_What is the intended behaviour?_ 
+
+Stop starting, start finishing! Focus on the oldest age work items and trying to finish those, rather than starting new work. Maybe these are blocked, forgotten about or are the kind of work of work that means they simply will take a long time (look to minimise these types of items!). Potentially incorporate it into your daily scrums/standups to check on the flow of work. 
+
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%202.png)
+
+### Stale Work
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%201.png)
+
+_What is this chart?_ 
+
+This chart shows the number of days since any in-progress (state of Committed, Active, Pending or Resolved) item was last updated.
+
+_What is the intended behaviour?_ 
+
+Identify work that has not be touched for a while and so decide if it needs to be unblocked, is worth keeping in the backlog or if it needs to remain in the current iteration. The oldest, most stale work items will appear from left to right. 
+
+### Average Work In Progress (WIP) Per Week
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%201.png)
+
+_What is this chart?_ 
+
+This chart shows the average number of items that were in-progress (state of Committed, Active, Pending or Resolved) each week.
+
+_What is the intended behaviour?_ 
+
+Stop starting, start finishing! Focus on the trend and the direction it's heading in, ideally this should be downwards or flat over time (provided the number is not too high!). Compare this to your WIP limits on your columns and overall system (the sum of all the WIP limits on your board).
+
+### Cumulative Flow
+![](https://raw.githubusercontent.com/nbrown02/FlowViz/main/Screenshots/WWIBD%201.png)
+
+_What is this chart?_ 
+
+The Cumulative Flow chart summarises the behaviour of the system over time, highighting trends in the rates of the different states of work.
+
+_What is the intended behaviour?_ 
+
+Use this chart to highlight bottlenecks and delays that can help the team in making system level improvements. 
+
 
 ## FAQs
 
