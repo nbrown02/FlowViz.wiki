@@ -15,7 +15,7 @@ Quick Links:
    - [Work Item Age](https://github.com/nbrown02/FlowViz/wiki/3.-WIP#work-item-age)
    - [Stale Work](https://github.com/nbrown02/FlowViz/wiki/3.-WIP#stale-work)
    - [Average Work In Progress Per Week](https://github.com/nbrown02/FlowViz/wiki/3.-WIP#average-work-in-progress-wip-per-week)
-   - [Cumulative Flow](https://github.com/nbrown02/FlowViz/wiki/3.-WIP#cumulative-flow)
+   - [Daily Work In Progress & Item Age](https://github.com/nbrown02/FlowViz/wiki/3.-WIP#daily-work-in-progress-and-item-age)
 4. [Blockers](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers)
    - [Current Blocked Items](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#current-blocked-items)
    - [Daily Blocked Items](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#daily-blocked-items)
