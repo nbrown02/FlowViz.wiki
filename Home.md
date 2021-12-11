@@ -26,11 +26,6 @@ Quick Links:
    - [Average Lead Time Per Week By Work Item](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time#average-lead-time-per-week-by-work-item)
    - [Cycle Time Scatter Plot](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time#cycle-time-scatter-plot)
    - [Lead Time Scatter Plot](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time#lead-time-scatter-plot)
-6. [Flow](https://github.com/nbrown02/FlowViz/wiki/6.-Flow)
-   - [Flow Velocity](https://github.com/nbrown02/FlowViz/wiki/6.-Flow#flow-velocity)
-   - [Flow Distribution](https://github.com/nbrown02/FlowViz/wiki/6.-Flow#flow-distribution)
-   - [Flow Load](https://github.com/nbrown02/FlowViz/wiki/6.-Flow#flow-load)
-   - [Flow Time](https://github.com/nbrown02/FlowViz/wiki/6.-Flow#flow-time)
-7. [FAQs](https://github.com/nbrown02/FlowViz/wiki/7.-FAQs)
+6. [FAQs](https://github.com/nbrown02/FlowViz/wiki/7.-FAQs)
 
 If you want to find out more about me or have a request, feel free to use the contact page on my [website](https://www.nicolasbrown.co.uk).
