@@ -4,10 +4,10 @@ Here you'll find explanations of the charts within FlowViz and how to use them, 
 
 Quick Links:
 1. [Dashboard](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard)
-   - [Productivity (Throughput)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#productivity--how-much)
-   - [Quality (Bug Rate)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#quality--how-well)
-   - [Responsiveness (Cycle Time)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#responsiveness--how-fast)
-   - [Sustainability (Net Flow)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#predictability--how-repeatable)
+   - [Productivity (Throughput)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#productivity-throughput)
+   - [Quality (Bug Rate)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#quality-bug-rate)
+   - [Responsiveness (Cycle Time)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#responsiveness-cycle-time)
+   - [Sustainability (Net Flow)](https://github.com/nbrown02/FlowViz/wiki/1.-Dashboard#sustainability-net-flow)
 2. [WIP](https://github.com/nbrown02/FlowViz/wiki/2.-WIP)
    - [Work Item Age](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#work-item-age)
    - [Stale Work](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#stale-work)
