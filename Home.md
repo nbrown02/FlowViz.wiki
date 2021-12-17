@@ -12,7 +12,7 @@ Quick Links:
    - [Work Item Age](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#work-item-age)
    - [Stale Work](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#stale-work)
    - [Daily Work In Progress (WIP)](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#daily-work-in-progress-wip)
-   - [Daily Work In Progress & Item Age](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#daily-work-in-progress-and-item-age)
+   - [Daily WIP x Item Age](https://github.com/nbrown02/FlowViz/wiki/2.-WIP#daily-wip-x-item-age)
 3. [Forecast](https://github.com/nbrown02/FlowViz/wiki/3.-Forecast)
    - [When Will It Be Done?](https://github.com/nbrown02/FlowViz/wiki/3.-Forecast#when-will-it-be-done)
    - [What Will We Get?](https://github.com/nbrown02/FlowViz/wiki/3.-Forecast#what-will-we-get)
