@@ -26,9 +26,9 @@ Quick Links:
    - [Lead Time Scatter Plot](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time#lead-time-scatter-plot)
    - [Average Cycle Time Per Week By Work Item](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time#average-cycle-time-per-week-by-work-item)
    - [Average Lead Time Per Week By Work Item](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time#average-lead-time-per-week-by-work-item)
-6. [Efficiency *COMING SOON*](https://github.com/nbrown02/FlowViz/wiki/6.-Efficiency-*Coming-Soon*)
-   - [Flow Efficiency](https://github.com/nbrown02/FlowViz/wiki/6.-Efficiency-*Coming-Soon*#flow-efficiency)
-   - [Time in Board Column](https://github.com/nbrown02/FlowViz/wiki/6.-Efficiency-*Coming-Soon*#time-in-board-column)
+6. [Efficiency](https://github.com/nbrown02/FlowViz/wiki/6.-Efficiency-*Coming-Soon*)
+   - [Flow Efficiency](https://github.com/nbrown02/FlowViz/wiki/6.-Efficiency#flow-efficiency)
+   - [Time in Board Column](https://github.com/nbrown02/FlowViz/wiki/6.-Efficiency#time-in-board-column)
 7. [FAQs](https://github.com/nbrown02/FlowViz/wiki/7.-FAQs)
 
 If you want to find out more about me or have a request, feel free to use the contact page on my [website](https://www.nicolasbrown.co.uk).
