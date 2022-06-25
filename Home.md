@@ -18,7 +18,7 @@ Quick Links:
    - [What Will We Get?](https://github.com/nbrown02/FlowViz/wiki/3.-Forecast#what-will-we-get)
 4. [Blockers](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers)
    - [Current Blocked Items](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#current-blocked-items)
-   - [Daily Blocked Items](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#daily-blocked-items)
+   - [Blocker Frequency](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#blocker-frequency)
    - [Days Lose to Being Blocked](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#days-lost-to-being-blocked)
    - [Blocked Vs. Unblocked](https://github.com/nbrown02/FlowViz/wiki/4.-Blockers#blocked-vs-unblocked)
 5. [Cycle Time](https://github.com/nbrown02/FlowViz/wiki/5.-Cycle-Time)
